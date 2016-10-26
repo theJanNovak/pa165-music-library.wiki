@@ -1,8 +1,8 @@
 |   Entity      | DAO           | TEST          |
 | ------------- |:-------------:|:-------------:|
-| Song          | Novak | XXXXXXXXXXXXX |
-| Album         | XXXXXXXXXXXXX | XXXXXXXXXXXXX |
-| Interpret     | XXXXXXXXXXXXX | Novak |
-| RecordCompany | XXXXXXXXXXXXX | XXXXXXXXXXXXX |
+| Song          | Novak | Holasek |
+| Album         | Holasek | Koza |
+| Interpret     | Koza | Novak |
+| RecordCompany | Koza| Novak |
 
 
